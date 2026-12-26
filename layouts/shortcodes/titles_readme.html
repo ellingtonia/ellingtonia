@@ -1,0 +1,6 @@
+<dl>
+{{ range $.Site.Data.discog.titles_readme }}
+  <dt>{{ .field }}</dt>
+  <dd>{{ partial "multiline.html" .description }}</dd>
+{{ end }}
+</dl>

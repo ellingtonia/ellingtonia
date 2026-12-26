@@ -244,7 +244,7 @@ Supported fields include:
 There are a few additional data files under `data/discog/` that are used by tooling and should not normally be edited directly:
 
 * `labels.json` — maps label codes to display names.
-* `titles.json` — this is displayed more-or-less directly in the discography and is self-explanatory.
+* `titles.json`, `suites.json`, `titles_readme.json` — the Titles and Suites pages, converted verbatim from the correspondent's spreadsheet and displayed directly. Row order is the intended sort order (by `sort_title`, which isn't displayed); newlines within cells render as line breaks.
 * `instruments.json` — as above.
 
 ## Editing instruments

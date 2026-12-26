@@ -6,6 +6,8 @@ menu:
     weight: 12
 ---
 
-Alternative title names and composer information.
+{{< titles_readme >}}
+
+See also [Suites]({{< ref "discography/suites" >}}).
 
 {{< titles >}}

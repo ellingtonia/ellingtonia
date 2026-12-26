@@ -3,7 +3,7 @@ title: Record labels
 
 menu:
   main:
-    weight: 13
+    weight: 14
 ---
 An explanation of the record label abbreviations used in the discography.
 

@@ -1,0 +1,22 @@
+<table class="striped">
+<thead>
+  <tr>
+    <th>Suite Title</th>
+    <th>Components</th>
+    <th>Year</th>
+    <th>Authors</th>
+    <th>Alternate Title</th>
+  </tr>
+</thead>
+<tbody>
+{{ range $.Site.Data.discog.suites }}
+<tr>
+  <td>{{ partial "multiline.html" .suite_title }}</td>
+  <td>{{ partial "multiline.html" .components }}</td>
+  <td>{{ partial "multiline.html" .year }}</td>
+  <td>{{ partial "multiline.html" .authors }}</td>
+  <td>{{ partial "multiline.html" .alternate_title }}</td>
+</tr>
+{{ end }}
+</tbody>
+</table>

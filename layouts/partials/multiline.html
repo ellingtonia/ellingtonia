@@ -1,0 +1,1 @@
+{{- with . }}{{ replace (htmlEscape .) "\n" "<br>" | safeHTML }}{{ end -}}

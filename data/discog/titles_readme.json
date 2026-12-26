@@ -1,0 +1,34 @@
+[
+    {
+        "field": "Title",
+        "description": "as per copyright registration / sheet music caption title; by default as per original release record label or per Ellington Collection at Smithsonian Institute"
+    },
+    {
+        "field": "Sort Title",
+        "description": "title without initial article or special character, or with initial number in words, so that it is sorted by the first significant word."
+    },
+    {
+        "field": "Year",
+        "description": "“©19**”: year of the copyright registration (usually of the version with English lyrics);\n“19**” or “ca. 19**”: year of composition of a tune not found on any catalog of copyright; year taken from “Music Is My Mistress” appendix when applicable;  \n“19**” : the year of a non music performance;\n“alt ©year” : is the year of copyright registration of an (official) alternate title;\n“alt” means the title is an (usually non official) alternate title;\n“n.a.”: non applicable;\n“unk”: unknown or undetermined year."
+    },
+    {
+        "field": "Authors",
+        "description": "music (m) and words (w) specifications as per copyright registration;\n“unk”: authors not identified; \n“n.a.”: when the title is no music; or is a cumulative title for improvised fillers\n“—”: for alternate titles, meaning same as main title’s authors"
+    },
+    {
+        "field": "Alternate Title(s)",
+        "description": "alternate titles to the main official title; \nmain title for compositions marked as “alt” in the “Year” field; \noriginal foreign-language title for works translated into English.\nOnly alternate titles shown on “ellingtonia” main discography section or on the label/cover of authorized records are also listed on a specific line of the table."
+    },
+    {
+        "field": "From",
+        "description": "Suite or soundtrack to which the piece belongs; in brackets if not composed specifically for it."
+    },
+    {
+        "field": "Note",
+        "description": "Explanatory note of titles, credits, dating…"
+    },
+    {
+        "field": "Main Sources",
+        "description": "“Catalog of Copyright Entries” - The Library of Congress, U.S.A. [Copyright][Copyright renewal] \nLuciano Missagli - Giovanni M. Volonté, “The New DESOR” 1999 [NDesor]\n“Guide to the Duke Ellington Collection” NMAH.AC.0301 (Smithsonian National Museum of American History) [Smithsonian]\nDuke Ellington, “Music Is My Mistress” [MIMM]\nMercer Ellington with Stanley Dance “Duke Ellington in Person - An Intimate Memoir”, [DEiP]\nErik Wiedemann “Kompositioner af Duke Ellington - et supplement”. 1986 [Wiedemann]\nSteven Lasker. Booklet of “Duke Ellington 1936-1940 Variety, Vocalion and OKeh Small Group Sessions”, Mosaic MD7-235 [Ms MD7-235 booklet]\nSteven Lasker. Booklet of “The Complete 1932-1940 Brunswick, Columbia and Master Recordings of Duke Ellington and His Famous Orchestra”, Mosaic MD11-248 [Ms MD11-248 booklet]"
+    }
+]
