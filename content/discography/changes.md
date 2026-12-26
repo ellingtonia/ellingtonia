@@ -6,6 +6,11 @@ menu:
     weight: 10
 ---
 
+## December 2026
+* New Titles page, replacing the old one, and a new Suites page.
+* 1957: "Rondilet" corrected to "Rondelet" (2 and 9 December 1957).
+* 1959: sessions of 01 and 14 April 1959 relabelled as Duke Ellington recording sessions at the Columbia studio, rather than Columbia recording sessions.
+
 ## October 2026
 * Moved vocalist initials that had been appended to the title text (e.g. "Lover Man (Oh, Where Can You Be?) - KD", "Tomorrow Mountain - V FL, TMe") into the vocalists field, across 1949, 1956, 1960, 1962, 1963, 1968 and 1970.
 * Site-wide recapitalisation and typo fixes in titles.
